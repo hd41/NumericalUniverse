@@ -188,7 +188,7 @@ document.addEventListener('DOMContentLoaded', renderZodiacGrid);
 function openChat(){
 
   const message = '';
-  const phoneNumber = '9013571042';
+  const phoneNumber = '7292056582';
   const whatsappUrl = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(message); window.open(whatsappUrl, "_blank");
 
   // --- disabled opening chat option ------
